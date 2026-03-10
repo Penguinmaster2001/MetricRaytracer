@@ -11,8 +11,8 @@
     <PackageReference Include="OpenTK" Version="4.8.2" />
     <PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
     <PackageReference Include="StbImageSharp" Version="2.30.15" />
-    <PackageReference Include="Magick.NET.Core" Version="14.8.2" />
-    <PackageReference Include="Magick.NET-Q16-HDRI-OpenMP-x64" Version="14.8.2" />
+    <PackageReference Include="Magick.NET.Core" Version="14.10.4" />
+    <PackageReference Include="Magick.NET-Q16-HDRI-OpenMP-x64" Version="14.10.4" />
   </ItemGroup>
 
 </Project>
